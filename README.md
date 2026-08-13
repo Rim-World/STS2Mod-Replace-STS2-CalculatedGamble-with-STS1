@@ -1,0 +1,1 @@
+# STS2Mod-Replace-STS2-CalculatedGamble-with-STS1
