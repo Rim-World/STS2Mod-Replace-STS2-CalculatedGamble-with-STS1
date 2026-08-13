@@ -1,0 +1,12 @@
+{
+  "id": "CalculatedGambleReplacementMod",
+  "name": "计算下注 (Calculated Gamble)",
+  "author": "TODO: author",
+  "description": "TODO: description. 将静默猎手的计算下注（Calculated Gamble）整卡替换为杀戮尖塔1同名卡牌：升级改为不再消耗，卡名/卡图/描述为 STS1 样式，支持 14 种语言（15 个语言目录）。",
+  "version": "0.1.0",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.107.1",
+  "dependencies": [],
+  "affects_gameplay": true
+}
